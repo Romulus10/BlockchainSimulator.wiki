@@ -26,6 +26,6 @@ The smart contract language for this blockchain will be a fairly easily-assemble
 | 9     | jgt           | x, y, label                                | Jump to a label if x is greater than y.      |
 | 10    | jeq           | x, y, label                                | Jump to a label if x is equal to y.          |
 | 11    | jmp           | label                                      | Jump unconditionally to a label.             |
-| 12    | ret           | x                                          | Returns the value in memory address x.   |
-| 13    | act           | None                                       | Creates a new account on the chain.      |
-| 14    | bal           | acct                                       | Retrieve a balance given an account name. |
+| 12    | ret           | x                                          | Returns the value in memory address x.       |
+| 13    | act           | None                                       | Creates a new account on the chain.          |
+| 14    | bal           | acct                                       | Retrieve a balance given an account name.    |
