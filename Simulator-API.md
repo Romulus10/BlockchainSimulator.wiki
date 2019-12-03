@@ -1,33 +1,40 @@
 # Blockchain Simulator API
-`/`
----
+## Test Endpoint
+`GET /`
 
-`/client/transaction/create`
----
+## New Transaction
+`POST /client/transaction/create`
+```
+{
+  'to': Address,
+  'from': Address,
+  'data': Smart Contract Code
+}
+```
 
-`/client/account/create`
----
+## List Transactions
+`GET /client/transaction/list`
 
-`/client/transaction/list`
----
+## List Transactions from Block
+`GET /client/transaction/list_by_block/:block_id`
 
-`/client/transaction/list_by_block/:block_id`
----
+## Retrieve a Specific Transaction
+`GET /client/transaction/:tx_id`
 
-`/client/transaction/:tx_id`
----
+## List Blocks
+`GET /client/block/list`
 
-`/client/block/list`
----
+## Retrieve a Specific Block
+`GET /client/block/:block_id`
 
-`/client/block/:block_id`
----
+## New Account
+`POST /client/account/create`
 
-`/client/account/:address`
----
+## Retrieve Account by Address
+`GET /client/account/:address`
 
-`/client/account/balance/:address`
----
+## Get Balance of Account by Address
+`GET /client/account/balance/:address`
 
-`/client/account/list`
----
+## List Accounts
+`GET /client/account/list`
